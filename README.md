@@ -26,14 +26,9 @@ BibTeX:
 
 ```bibtex
 @inproceedings{zhu2026talk,
-  title     = {Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested {LLM} Agents},
-  author    = {Zhu, Shuhui and Lin, Yue and Kaistha, Shriya and Li, Wenhao and Wang, Baoxiang and Zha, Hongyuan and Hadfield, Gillian K. and Poupart, Pascal},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
-  year      = {2026},
-  volume    = {306},
-  series    = {Proceedings of Machine Learning Research},
-  publisher = {PMLR},
-  address   = {Seoul, South Korea},
-  url       = {https://arxiv.org/abs/2602.07777},
+  title={Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested {LLM} Agents},
+  author={Zhu, Shuhui and Lin, Yue and Kaistha, Shriya and Li, Wenhao and Wang, Baoxiang and Zha, Hongyuan and Hadfield, Gillian K. and Poupart, Pascal},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026}
 }
 ```
