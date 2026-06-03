@@ -20,7 +20,7 @@ This repository implements ALIGN ([ICML 2026](https://icml.cc/Conferences/2026))
 
 ## Citation
 
-If you use this code or the ALIGN framework, please cite our paper. Proceedings reference: *Proceedings of the 43rd International Conference on Machine Learning*, Seoul, South Korea. PMLR 306, 2026.
+If you use this code or the ALIGN framework, please cite our paper. 
 
 BibTeX:
 
